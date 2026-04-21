@@ -32,9 +32,16 @@ class CurriculoItem {
 }
 
 // --- ESTADO GLOBAL ---
-List<CurriculoItem> listaExperiencias = [];
-List<CurriculoItem> listaProjetos = [];
-List<CurriculoItem> listaEscolaridade = [];
+List<CurriculoItem> listaExperiencias = [
+  CurriculoItem(titulo: "IBM", periodo: "2020-2025", tipo: "Dev"),
+  CurriculoItem(titulo: "APPLE", periodo: "2015-2020", tipo: "Suporte"),
+];
+List<CurriculoItem> listaProjetos = [
+  CurriculoItem(titulo: "PI-III", periodo: "2026-2026", tipo: "PO")
+];
+List<CurriculoItem> listaEscolaridade = [
+  CurriculoItem(titulo: "IFC", periodo: "2024-2026", tipo: "Estudo")
+];
 
 // --- HOME ---
 class TelaHome extends StatelessWidget {
